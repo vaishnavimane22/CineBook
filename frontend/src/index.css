@@ -1,0 +1,36 @@
+:root {
+  --primary: #ff4d6d;
+  --primary-dark: #e03c5a;
+  --primary-light: #ff7a93;
+  --bg: #0a0b10;
+  --card-bg: #161822;
+  --white: #ffffff;
+  --text-dark: #ffffff;
+  --text-mid: #b0b3c6;
+  --text-light: #6b708d;
+  --border: rgba(255,255,255,0.08);
+  --card-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  --radius: 12px;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  background-image: 
+    radial-gradient(circle at 0% 50%, rgba(255, 77, 109, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 100% 80%, rgba(255, 77, 109, 0.05) 0%, transparent 40%);
+  background-attachment: fixed;
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+button { cursor: pointer; font-family: var(--font-body); }
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f0f0f8; }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }

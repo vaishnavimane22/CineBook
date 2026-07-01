@@ -1,0 +1,102 @@
+.bookings-page { min-height: 100vh; padding: 2rem 0; }
+.bookings-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.bookings-title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 2rem;
+  color: #fff;
+  margin: 0 0 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* Tabs */
+.booking-tabs {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1.75rem;
+  flex-wrap: wrap;
+}
+.booking-tab {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.5);
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.2s;
+}
+.booking-tab:hover { color: #fff; }
+.booking-tab.active {
+  background: rgba(255, 77, 109, 0.12);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.tab-count {
+  background: rgba(255,255,255,0.1);
+  padding: 1px 6px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+}
+.booking-tab.active .tab-count { background: rgba(255, 77, 109, 0.2); color: var(--primary); }
+
+.bookings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.25rem;
+}
+
+.booking-skeleton {
+  height: 180px;
+  border-radius: 12px;
+  background: var(--card-bg);
+}
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,0.03) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.03) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.6s infinite;
+}
+
+.bookings-loading { display: flex; flex-direction: column; gap: 1rem; }
+
+.bookings-empty {
+  text-align: center;
+  padding: 4rem;
+  color: rgba(255,255,255,0.35);
+  font-family: 'DM Sans', sans-serif;
+}
+.bookings-empty span { font-size: 2.5rem; display: block; margin-bottom: 1rem; }
+.bookings-empty button {
+  margin-top: 1rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .bookings-inner { grid-template-columns: 1fr; }
+  .bookings-sidebar { display: none; }
+  .bookings-grid { grid-template-columns: 1fr; }
+}

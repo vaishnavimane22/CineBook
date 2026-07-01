@@ -1,0 +1,58 @@
+.not-found-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+.nf-content { max-width: 420px; }
+.nf-icon { font-size: 4rem; margin-bottom: 1rem; }
+.nf-code {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 6rem;
+  color: #ffc800;
+  margin: 0;
+  line-height: 1;
+  letter-spacing: 4px;
+}
+.nf-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.4rem;
+  color: #fff;
+  margin: 0.5rem 0 0.75rem;
+  font-weight: 700;
+}
+.nf-sub {
+  color: rgba(255,255,255,0.4);
+  font-size: 0.9rem;
+  font-family: 'DM Sans', sans-serif;
+  margin: 0 0 2rem;
+  line-height: 1.6;
+}
+.nf-actions { display: flex; gap: 0.75rem; justify-content: center; }
+.nf-home-btn {
+  background: #ffc800;
+  color: #000;
+  border: none;
+  padding: 0.7rem 1.75rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+.nf-home-btn:hover { background: #e6b400; }
+.nf-back-btn {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.7);
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+.nf-back-btn:hover { color: #fff; }

@@ -1,0 +1,42 @@
+/* ── additions to your existing Navbar.css ──
+   Paste these rules at the bottom of your current Navbar.css file */
+
+/* Profile icon button (replaces Sign In when logged in) */
+.profile-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #e02020;
+  background: #fff5f5;
+  color: #e02020;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, transform 0.15s;
+  padding: 0;
+  overflow: hidden;
+}
+.profile-icon-btn:hover {
+  background: #ffe5e5;
+  transform: scale(1.06);
+}
+.profile-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Modal error message */
+.modal-error {
+  background: #fff0f0;
+  color: #c0392b;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  width: 100%;
+  margin-bottom: 4px;
+  text-align: center;
+}

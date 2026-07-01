@@ -1,0 +1,366 @@
+.movie-detail-page {
+    min-height: 100vh;
+}
+
+/* Hero */
+.movie-hero {
+    position: relative;
+    background-size: cover;
+    background-position: center top;
+    padding: 4rem 0 3rem;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.95) 40%, rgba(0, 0, 0, 0.5) 100%),
+        linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 40%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+}
+
+.hero-poster {
+    width: 200px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.hero-info {
+    flex: 1;
+}
+
+.hero-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    color: #fff;
+    margin: 0 0 1rem;
+    letter-spacing: 1px;
+    line-height: 1.1;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.meta-badge {
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.8);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.rating-badge {
+    background: rgba(255, 200, 0, 0.15);
+    color: #f02349;
+}
+
+.status-badge.now_showing {
+    background: rgba(34, 197, 94, 0.15);
+    color: #22c55e;
+}
+
+.status-badge.upcoming {
+    background: rgba(255, 107, 53, 0.15);
+    color: #ff6b35;
+}
+
+.hero-genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.genre-pill {
+    border: 1px solid rgba(233, 53, 53, 0.3);
+    color: #f02349;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.hero-release {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.82rem;
+    margin: 0 0 0.75rem;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.hero-desc {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 0 0 1rem;
+    font-family: 'DM Sans', sans-serif;
+    max-width: 600px;
+}
+
+.hero-crew {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+    margin: 0 0 0.4rem;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.crew-label {
+    color: rgba(255, 255, 255, 0.3);
+    font-weight: 600;
+}
+
+/* Showtimes section */
+.showtimes-section {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+}
+
+.showtimes-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.8rem;
+    color: #fff;
+    margin: 0 0 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Date picker */
+.date-picker {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+}
+
+.date-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.6rem 0.9rem;
+    background: #141418;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    min-width: 64px;
+    flex-shrink: 0;
+    gap: 2px;
+}
+
+.date-btn:hover {
+    border-color: rgba(221, 61, 46, 0.3);
+}
+
+.date-btn.active {
+    background: rgba(255, 200, 0, 0.12);
+    border-color: #f02349;
+}
+
+.date-day {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.date-num {
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1;
+}
+
+.date-mon {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.65rem;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.date-btn.active .date-day,
+.date-btn.active .date-num,
+.date-btn.active .date-mon {
+    color: #f02349;
+}
+
+/* Cinema block */
+.cinema-showtimes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.cinema-block {
+    background: #141418;
+    border-radius: 10px;
+    padding: 1.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.cinema-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.cinema-name {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 3px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.cinema-city {
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 0.75rem;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.cinema-info-btn {
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.75rem;
+    padding: 3px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.2s;
+    flex-shrink: 0;
+}
+
+.cinema-info-btn:hover {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.showtime-slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.showtime-slot {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 7px;
+    padding: 0.5rem 0.9rem;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    transition: all 0.2s;
+    min-width: 80px;
+}
+
+.showtime-slot:hover:not(:disabled) {
+    background: rgba(255, 200, 0, 0.1);
+    border-color: #f02349;
+}
+
+.showtime-slot.sold-out {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.slot-time {
+    color: #fff;
+    font-size: 0.92rem;
+    font-weight: 700;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.slot-seats {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.65rem;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.slot-seats.low {
+    color: #ef4444;
+}
+
+.slot-price {
+    color: #22c55e;
+    font-size: 0.72rem;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.showtimes-loading,
+.no-showtimes {
+    text-align: center;
+    padding: 2.5rem;
+    color: rgba(255, 255, 255, 0.35);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.no-showtimes span {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Loading state */
+.movie-detail-loading {
+    padding: 3rem 1.5rem;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.movie-not-found {
+    text-align: center;
+    padding: 5rem 2rem;
+    color: rgba(255, 255, 255, 0.4);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.movie-not-found span {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.movie-not-found button {
+    margin-top: 1rem;
+    background: #f02349;
+    color: #000;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 700;
+    font-family: 'DM Sans', sans-serif;
+}
+
+@media (max-width: 640px) {
+    .hero-content {
+        flex-direction: column;
+    }
+
+    .hero-poster {
+        width: 140px;
+        align-self: center;
+    }
+}

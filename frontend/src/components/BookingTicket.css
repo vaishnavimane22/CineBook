@@ -1,0 +1,113 @@
+.booking-ticket {
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.booking-ticket:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+}
+.booking-ticket.cancelled { opacity: 0.6; }
+
+.ticket-header {
+  padding: 1.2rem 1.2rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.ticket-movie-title {
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+}
+.ticket-cinema {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.78rem;
+  font-family: 'DM Sans', sans-serif;
+}
+.ticket-status {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Torn ticket divider */
+.ticket-divider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 0.5rem;
+}
+.hole {
+  width: 16px;
+  height: 16px;
+  background: var(--bg);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.hole.left { margin-left: -8px; }
+.hole.right { margin-right: -8px; }
+.dashes {
+  flex: 1;
+  border-top: 2px dashed rgba(255,255,255,0.1);
+}
+
+.ticket-body {
+  padding: 1rem 1.2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+.ticket-detail { display: flex; flex-direction: column; gap: 3px; }
+.detail-label {
+  color: rgba(255,255,255,0.38);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: 'DM Sans', sans-serif;
+}
+.detail-value {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+}
+.seats-value { color: var(--primary); }
+.price-value { color: #22c55e; font-size: 1rem; }
+
+.ticket-footer {
+  padding: 0.75rem 1.2rem;
+  background: rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ticket-id {
+  color: rgba(255,255,255,0.3);
+  font-size: 0.72rem;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+.cancel-btn {
+  background: rgba(239,68,68,0.15);
+  border: 1px solid rgba(239,68,68,0.3);
+  color: #ef4444;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+}
+.cancel-btn:hover { background: rgba(239,68,68,0.3); }

@@ -1,0 +1,201 @@
+/* ── Add these rules to your existing SeatSelectionPage.css ──
+   These styles handle the sign-in and success modals inside SeatSelectionPage */
+
+/* Shared overlay */
+.ssp-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sign-in box */
+.ssp-modal-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 28px;
+  width: 360px;
+  max-width: 95vw;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.3);
+}
+
+.ssp-modal-close {
+  position: absolute;
+  top: 14px; right: 14px;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #888;
+  cursor: pointer;
+}
+
+.ssp-modal-logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.ssp-modal-logo .logo-cine { color: #e02020; }
+.ssp-modal-logo .logo-book { color: #1a1a1a; }
+
+.ssp-modal-box h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.ssp-modal-box p {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+}
+
+.ssp-modal-error {
+  background: #fff0f0;
+  color: #c0392b;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  width: 100%;
+  text-align: center;
+}
+
+.ssp-modal-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  box-sizing: border-box;
+  transition: border 0.2s;
+}
+.ssp-modal-input:focus { border-color: #e02020; }
+
+.ssp-modal-submit {
+  width: 100%;
+  padding: 12px;
+  background: #e02020;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: background 0.2s;
+}
+.ssp-modal-submit:hover { background: #c01818; }
+
+.ssp-modal-footer {
+  font-size: 0.82rem;
+  color: #666;
+  margin: 0;
+}
+.ssp-modal-footer span {
+  color: #e02020;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ── Success box ── */
+.ssp-success-box {
+  background: #fff;
+  border-radius: 20px;
+  padding: 36px 32px;
+  width: 380px;
+  max-width: 95vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  text-align: center;
+  animation: popIn 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+
+@keyframes popIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+.ssp-success-icon {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 1.8rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #a5d6a7;
+  margin-bottom: 4px;
+}
+
+.ssp-success-box h2 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.ssp-success-box > p {
+  font-size: 0.88rem;
+  color: #666;
+  margin: 0;
+}
+
+.ssp-success-id {
+  background: #f5f5f7;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  color: #444;
+  letter-spacing: 0.5px;
+}
+.ssp-success-id strong { color: #e02020; }
+
+.ssp-success-details {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 14px 20px;
+  width: 100%;
+  font-size: 0.85rem;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ssp-success-amount {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-top: 6px;
+}
+
+.ssp-success-btn {
+  width: 100%;
+  padding: 13px;
+  background: #e02020;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: background 0.2s;
+}
+.ssp-success-btn:hover { background: #c01818; }

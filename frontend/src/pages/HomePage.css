@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+.home-page { min-height: 100vh; }
+
+.movies-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 1rem;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+  gap: 1rem;
+}
+.section-title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 2rem;
+  color: #fff;
+  margin: 0 0 0.25rem;
+  letter-spacing: 1px;
+}
+.section-sub {
+  color: rgba(255,255,255,0.4);
+  font-size: 0.85rem;
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+}
+.see-all-btn {
+  background: none;
+  border: 1px solid rgba(255, 77, 109, 0.3);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.see-all-btn:hover { background: rgba(255, 77, 109, 0.1); }
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Skeleton */
+.movie-card-skeleton {
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.skeleton-poster {
+  aspect-ratio: 2/3;
+  background: var(--card-bg);
+}
+.skeleton-info { padding: 0.75rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.skeleton-line { height: 12px; border-radius: 4px; background: var(--card-bg); }
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,0.03) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.03) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.6s infinite;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: rgba(255,255,255,0.3);
+  font-family: 'DM Sans', sans-serif;
+}
+.empty-state span { font-size: 2.5rem; display: block; margin-bottom: 0.75rem; }
+
+/* Features strip */
+.features-strip {
+  background: var(--card-bg);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-top: 3rem;
+  padding: 2rem 1.5rem;
+}
+.features-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.feature-icon { font-size: 1.8rem; flex-shrink: 0; }
+.feature-title {
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+}
+.feature-desc {
+  color: rgba(255,255,255,0.4);
+  font-size: 0.78rem;
+  font-family: 'DM Sans', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .movies-grid { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); }
+  .section-title { font-size: 1.6rem; }
+}

@@ -1,0 +1,108 @@
+.carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-slide {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0.5; transform: scale(1.02); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.carousel-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  width: 100%;
+}
+
+.carousel-title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  color: #fff;
+  margin: 0 0 1rem;
+  line-height: 1.1;
+  max-width: 600px;
+  letter-spacing: 1px;
+}
+
+.carousel-subtitle {
+  color: rgba(255,255,255,0.72);
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  margin: 0 0 2rem;
+  max-width: 480px;
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+}
+
+.carousel-cta {
+  background: #f02349;
+  color: #000;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.2s;
+}
+.carousel-cta:hover {
+  background: #f02349;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(223, 80, 64, 0.35);
+}
+
+/* Decorative circles */
+.carousel-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.deco-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+}
+.c1 { width: 500px; height: 500px; right: -100px; top: -150px; }
+.c2 { width: 300px; height: 300px; right: 200px; bottom: -100px; }
+.c3 { width: 200px; height: 200px; right: 500px; top: 50px; }
+
+/* Dots */
+.carousel-dots {
+  position: absolute;
+  bottom: 1.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.5rem;
+  z-index: 5;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  padding: 0;
+}
+.dot.active {
+  width: 24px;
+  border-radius: 4px;
+  background: #f02349;
+}
